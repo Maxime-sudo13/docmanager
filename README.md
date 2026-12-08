@@ -1,5 +1,9 @@
 # Mes papiers
 
+[![Vidéo de présentation de Mes papiers (37 s) : clique pour la regarder](docs/video/apercu.jpg)](docs/video/Mes-papiers-demo.mp4)
+
+▶ **[Regarder la vidéo de présentation](docs/video/Mes-papiers-demo.mp4)** (37 s, format vertical, l'application en action)
+
 Application web installable (PWA) pour ranger ses papiers administratifs et
 être prévenu avant les échéances. Tout tourne dans le navigateur : aucun
 serveur, aucun compte, les documents ne quittent jamais l'appareil.
